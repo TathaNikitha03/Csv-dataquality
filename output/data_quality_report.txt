@@ -1,0 +1,39 @@
+========================================
+         DATA QUALITY REPORT
+========================================
+
+DATASET INFORMATION
+----------------------------------------
+Total Rows: 21
+Total Columns: 7
+
+MISSING VALUES
+----------------------------------------
+employee_id     0
+name            0
+department      2
+salary          2
+city            1
+experience      1
+joining_date    1
+
+MISSING VALUE PERCENTAGE
+----------------------------------------
+employee_id     0.00
+name            0.00
+department      9.52
+salary          9.52
+city            4.76
+experience      4.76
+joining_date    4.76
+
+DUPLICATE ANALYSIS
+----------------------------------------
+Exact Duplicate Rows: 0
+Duplicate Employee IDs: 1
+
+DATA QUALITY SCORE
+----------------------------------------
+Completeness Score: 95.24%
+Uniqueness Score: 95.24%
+Overall Data Quality Score: 95.24%

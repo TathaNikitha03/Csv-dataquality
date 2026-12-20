@@ -1,0 +1,22 @@
+employee_id,name,department,salary,city,experience,joining_date
+101,Ravi Kumar,IT,50000,Hyderabad,3,2023-01-15
+102,Priya Sharma,HR,60000,Chennai,5,2021-06-10
+103,Anil Reddy,IT,45000,Hyderabad,2,2024-02-20
+104,Sneha Rao,Finance,75000,Bangalore,7,2019-11-05
+105,Rahul Verma,HR,60000,Chennai,4,2022-03-18
+106,Neha Singh,IT,,Hyderabad,3,2023-07-25
+107,Kiran Kumar,Finance,40000,Bangalore,1,2025-01-12
+108,Divya Patel,,35000,Hyderabad,2,2024-05-30
+109,Amit Shah,IT,52000,,4,2022-09-14
+110,Pooja Mehta,Marketing,48000,Mumbai,3,2023-04-22
+111,Arjun Nair,IT,55000,Hyderabad,,2022-12-01
+112,Kavya Reddy,Finance,68000,Bangalore,6,2020-08-17
+113,Rohit Sharma,Marketing,47000,Mumbai,2,2024-01-08
+114,Meena Iyer,HR,58000,Chennai,5,
+115,Vikram Singh,IT,72000,Hyderabad,8,2018-06-15
+116,Anjali Rao,Finance,65000,Bangalore,5,2021-10-20
+117,Suresh Kumar,Marketing,,Mumbai,3,2023-02-11
+118,Nisha Patel,HR,54000,Chennai,4,2022-07-19
+119,Manoj Reddy,IT,51000,Hyderabad,3,2023-09-05
+120,Swathi Nair,Finance,62000,Bangalore,4,2022-11-23
+108,Divya Patel,,35000,Hyderabad,2,2024-05-30 
